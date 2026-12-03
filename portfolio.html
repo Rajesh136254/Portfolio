@@ -4,7 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rajeswara Reddy | Full Stack Developer Portfolio</title>
+    <title>Rajeswara Reddy | AI Engineer &amp; SaaS Founder</title>
+    <meta name="description" content="Sura Rajeswara Reddy — AI Engineer and RedSorm founder with 3.5 years of experience in agentic AI, RAG, full-stack products, and production delivery. Explore projects, experience, and resume.">
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <!-- EmailJS Library -->
@@ -345,6 +346,24 @@
             animation: pulse 2s ease-in-out infinite;
         }
 
+        /* Content additions use the existing visual system. */
+        #experience strong,
+        #experience b,
+        #resume b {
+            color: #e5e7eb;
+            font-weight: 600;
+        }
+
+        #typing-text {
+            display: inline-block;
+            min-height: 1.25em;
+        }
+
+        #resume .flex-wrap,
+        #contact a {
+            overflow-wrap: anywhere;
+        }
+
         /* Print Styles */
         @media print {
             body * {
@@ -406,7 +425,7 @@
         <div class="container mx-auto px-6 py-4">
             <div class="flex justify-between items-center">
                 <div class="text-2xl font-bold gradient-text">Rajeswara Reddy</div>
-                <div class="hidden md:flex space-x-8">
+                <div class="hidden lg:flex space-x-6 xl:space-x-8">
                     <a href="#home" class="nav-link text-gray-300 hover:text-white transition relative group">
                         Home
                         <span
@@ -416,6 +435,10 @@
                         About
                         <span
                             class="absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-r from-purple-500 to-pink-500 group-hover:w-full transition-all duration-300"></span>
+                    </a>
+                    <a href="#experience" class="nav-link text-gray-300 hover:text-white transition relative group">
+                        Experience
+                        <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-r from-purple-500 to-pink-500 group-hover:w-full transition-all duration-300"></span>
                     </a>
                     <a href="#skills" class="nav-link text-gray-300 hover:text-white transition relative group">
                         Skills
@@ -438,7 +461,7 @@
                             class="absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-r from-purple-500 to-pink-500 group-hover:w-full transition-all duration-300"></span>
                     </a>
                 </div>
-                <button id="mobile-menu-btn" class="md:hidden text-white">
+                <button id="mobile-menu-btn" class="lg:hidden text-white" aria-label="Toggle navigation" aria-controls="mobileMenu" aria-expanded="false">
                     <i class="fas fa-bars text-2xl"></i>
                 </button>
             </div>
@@ -446,10 +469,11 @@
     </nav>
 
     <!-- Mobile Menu -->
-    <div class="mobile-menu fixed top-0 right-0 w-full h-full glass-strong z-40 md:hidden" id="mobileMenu">
-        <div class="flex flex-col items-center justify-center h-full space-y-8">
+    <div class="mobile-menu fixed top-0 right-0 w-full h-full glass-strong z-40 lg:hidden" id="mobileMenu">
+        <div class="flex flex-col items-center justify-center h-full space-y-5 pt-20 pb-8 overflow-y-auto">
             <a href="#home" class="mobile-link text-2xl text-white hover:text-purple-400 transition">Home</a>
             <a href="#about" class="mobile-link text-2xl text-white hover:text-purple-400 transition">About</a>
+            <a href="#experience" class="mobile-link text-2xl text-white hover:text-purple-400 transition">Experience</a>
             <a href="#skills" class="mobile-link text-2xl text-white hover:text-purple-400 transition">Skills</a>
             <a href="#projects" class="mobile-link text-2xl text-white hover:text-purple-400 transition">Projects</a>
             <a href="#resume" class="mobile-link text-2xl text-white hover:text-purple-400 transition">Resume</a>
@@ -469,11 +493,11 @@
                         Hi, I'm <span class="gradient-text">Rajeswara Reddy</span>
                     </h1>
                     <h2 class="text-xl md:text-4xl text-gray-400">
-                        <span id="typing-text" class="typing"></span>
+                        <span id="typing-text" class="typing">AI Engineer</span>
                     </h2>
                     <p class="text-lg text-gray-400 leading-relaxed">
-                        A passionate Full Stack Developer with 2.5 years of experience crafting beautiful, functional,
-                        and user-centric digital experiences.
+                        AI Engineer and SaaS founder with 3.5 years of experience turning business needs into
+                        AI applications, full-stack products, and reliable production systems.
                     </p>
                     <div class="flex flex-wrap gap-4">
                         <a href="#projects"
@@ -486,12 +510,11 @@
                         </a>
                     </div>
                     <div class="flex gap-4 pt-4">
-                        <a href="#"
+                        <a href="https://github.com/Rajesh136254" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile"
                             class="w-12 h-12 glass rounded-full flex items-center justify-center hover-lift hover:bg-purple-600 transition">
                             <i class="fab fa-github text-xl"></i>
                         </a>
-                        <a href="https://www.linkedin.com/in/sura-rajeswara-reddy-6770a523a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
-                            target="_blank"
+                        <a href="https://www.linkedin.com/in/sura-rajeswara-reddy-6770a523a" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile"
                             class="w-12 h-12 glass rounded-full flex items-center justify-center hover-lift hover:bg-purple-600 transition">
                             <i class="fab fa-linkedin text-xl"></i>
                         </a>
@@ -536,43 +559,44 @@
                     </div>
                 </div>
                 <div class="md:w-2/3 space-y-6 reveal">
-                    <h3 class="text-2xl md:text-3xl font-bold">Full Stack Developer & Problem Solver</h3>
+                    <h3 class="text-2xl md:text-3xl font-bold">AI Engineer &amp; SaaS Founder</h3>
                     <p class="text-gray-400 text-base md:text-lg leading-relaxed">
-                        With **2.5 years of professional experience** at **Snovasys Software Solutions**, I have
-                        contributed significantly to the development of the 'Users' and 'Office TV' modules in **Time
-                        Champ** — a powerful employee monitoring software.
+                        I build AI applications that connect real business workflows with usable products. At
+                        <strong class="text-gray-200">PwC</strong>, I work on enterprise AI readiness, agentic assistants,
+                        and production reliability. As the founder of <strong class="text-gray-200">RedSorm</strong>,
+                        I take products from architecture and APIs through deployment and client onboarding.
                     </p>
                     <p class="text-gray-400 text-base md:text-lg leading-relaxed">
-                        Beyond development, I have also served as a **Technical Support Expert**, where I improved
-                        customer flows and support processes to ensure a seamless experience. I specialize in building
-                        scalable web applications using Angular, React, Node.js, and MySQL.
+                        Previously at <strong class="text-gray-200">Snovasys</strong>, I delivered Time Champ modules,
+                        resolved production issues, and automated operational workflows. My work combines Python,
+                        FastAPI, React, Next.js, and Node.js with LangGraph, RAG, and practical customer problem-solving.
                     </p>
-                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6 pt-6">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4 md:gap-6 pt-6">
                         <div class="glass p-6 rounded-xl hover-lift">
-                            <div class="flex items-center gap-4">
-                                <div class="w-12 h-12 premium-gradient rounded-lg flex items-center justify-center">
+                            <div class="flex flex-col items-start gap-3">
+                                <div class="w-12 h-12 shrink-0 premium-gradient rounded-lg flex items-center justify-center">
                                     <i class="fas fa-calendar-alt text-2xl"></i>
                                 </div>
                                 <div>
-                                    <p class="text-2xl font-bold">2.5+</p>
+                                    <p class="text-2xl font-bold">3.5</p>
                                     <p class="text-gray-400">Years Experience</p>
                                 </div>
                             </div>
                         </div>
                         <div class="glass p-6 rounded-xl hover-lift">
-                            <div class="flex items-center gap-4">
-                                <div class="w-12 h-12 premium-gradient-2 rounded-lg flex items-center justify-center">
+                            <div class="flex flex-col items-start gap-3">
+                                <div class="w-12 h-12 shrink-0 premium-gradient-2 rounded-lg flex items-center justify-center">
                                     <i class="fas fa-project-diagram text-2xl"></i>
                                 </div>
                                 <div>
-                                    <p class="text-2xl font-bold">6+</p>
-                                    <p class="text-gray-400">Projects Done</p>
+                                    <p class="text-2xl font-bold">9</p>
+                                    <p class="text-gray-400">Projects Showcased</p>
                                 </div>
                             </div>
                         </div>
                         <div class="glass p-6 rounded-xl hover-lift">
-                            <div class="flex items-center gap-4">
-                                <div class="w-12 h-12 premium-gradient-3 rounded-lg flex items-center justify-center">
+                            <div class="flex flex-col items-start gap-3">
+                                <div class="w-12 h-12 shrink-0 premium-gradient-3 rounded-lg flex items-center justify-center">
                                     <i class="fas fa-code text-2xl"></i>
                                 </div>
                                 <div>
@@ -582,8 +606,8 @@
                             </div>
                         </div>
                         <div class="glass p-6 rounded-xl hover-lift">
-                            <div class="flex items-center gap-4">
-                                <div class="w-12 h-12 premium-gradient rounded-lg flex items-center justify-center">
+                            <div class="flex flex-col items-start gap-3">
+                                <div class="w-12 h-12 shrink-0 premium-gradient rounded-lg flex items-center justify-center">
                                     <i class="fas fa-robot text-2xl"></i>
                                 </div>
                                 <div>
@@ -598,6 +622,65 @@
         </div>
     </section>
 
+    <!-- Experience Section -->
+    <section id="experience" class="py-20 bg-black/30">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl md:text-5xl font-bold text-center mb-6 reveal">Professional <span class="gradient-text">Experience</span></h2>
+            <p class="text-gray-400 text-center text-lg max-w-3xl mx-auto mb-12 reveal">From enterprise AI to founder-led products: requirements, implementation, deployment, and production support.</p>
+            <div class="max-w-5xl mx-auto space-y-6">
+                    <article class="glass rounded-2xl p-6 md:p-8 reveal">
+                        <div class="flex flex-col sm:flex-row sm:justify-between sm:items-start gap-3 mb-3">
+                            <div>
+                                <h3 class="text-lg md:text-xl font-bold">Founder and AI Full-Stack Developer</h3>
+                                <p class="text-purple-400 font-semibold mt-1">RedSorm</p>
+                            </div>
+                            <span class="text-sm px-3 py-1 glass rounded-full text-purple-300 whitespace-nowrap self-start">Sep 2025 – Present</span>
+                        </div>
+                        <p class="text-gray-400 text-sm mb-4"><i class="fas fa-map-marker-alt mr-2" aria-hidden="true"></i>Bangalore, India</p>
+                        <ul class="space-y-3 text-gray-400 leading-relaxed list-disc pl-5">
+                            <li>Founded, built, and launched RedSorm, a live SaaS platform serving a growing client base of restaurants, hotels, and cafés. Led client demos and onboarding, prioritized the roadmap based on operator feedback, and cut onboarding time by <b>40%</b>.</li>
+                            <li>Built an end-to-end hospitality platform connecting QR menus and self-service table ordering with real-time kitchen workflows, barcode-enabled billing and inventory, and multi-branch administration.</li>
+                            <li>Designed <b>20+ REST APIs</b> and a normalized MySQL schema, reducing average query response time by <b>35%</b>. Implemented role-based access for <b>5+ user roles</b> and operated the production platform with <b>99%+ uptime</b>.</li>
+                            <li>Built branch-level analytics for orders, revenue, expenses, and profit and loss, with custom date ranges and PDF and Excel exports for restaurant operators.</li>
+                        </ul>
+                    </article>
+                    <article class="glass rounded-2xl p-6 md:p-8 reveal">
+                        <div class="flex flex-col sm:flex-row sm:justify-between sm:items-start gap-3 mb-3">
+                            <div>
+                                <h3 class="text-lg md:text-xl font-bold">AI Engineer</h3>
+                                <p class="text-purple-400 font-semibold mt-1">PwC</p>
+                            </div>
+                            <span class="text-sm px-3 py-1 glass rounded-full text-purple-300 whitespace-nowrap self-start">Apr 2025 – Present</span>
+                        </div>
+                        <p class="text-gray-400 text-sm mb-4"><i class="fas fa-map-marker-alt mr-2" aria-hidden="true"></i>Hyderabad, India</p>
+                        <ul class="space-y-3 text-gray-400 leading-relaxed list-disc pl-5">
+                            <li>Built an enterprise AI readiness platform with <b>Python, FastAPI, Next.js, TypeScript and PostgreSQL</b>, delivering assessment workflows and client-facing features.</li>
+                            <li>Developed an agentic assistant using <b>LangGraph, Azure OpenAI and Langfuse</b>, with multi-agent routing and tool calling to answer questions on assessment results.</li>
+                            <li>Automated bulk onboarding for <b>500+ organizations per batch</b>, including parallel AI assessments, peer benchmarking and retry recovery.</li>
+                            <li>Used <b>Locust</b> load testing to identify and address API, database connection-pool and background-worker bottlenecks.</li>
+                            <li>Supported production reliability on <b>Kubernetes and Argo CD</b>; resolved LLM endpoint SSL issues, connection-pool exhaustion and pipeline failures.</li>
+                        </ul>
+                    </article>
+                    <article class="glass rounded-2xl p-6 md:p-8 reveal">
+                        <div class="flex flex-col sm:flex-row sm:justify-between sm:items-start gap-3 mb-3">
+                            <div>
+                                <h3 class="text-lg md:text-xl font-bold">AI Engineer</h3>
+                                <p class="text-purple-400 font-semibold mt-1">Snovasys Software Solutions Pvt Ltd</p>
+                            </div>
+                            <span class="text-sm px-3 py-1 glass rounded-full text-purple-300 whitespace-nowrap self-start">Aug 2023 – Mar 2025</span>
+                        </div>
+                        <p class="text-gray-400 text-sm mb-4"><i class="fas fa-map-marker-alt mr-2" aria-hidden="true"></i>Ongole, India</p>
+                        <ul class="space-y-3 text-gray-400 leading-relaxed list-disc pl-5">
+                            <li>Delivered User Management and Office TV Dashboard modules for <b>Time Champ</b>, improving dashboard load performance by <b>30%</b>.</li>
+                            <li>Resolved <b>50+ critical production bugs</b> through live debugging and direct client-system analysis, reducing average issue resolution time by <b>25%</b>.</li>
+                            <li>Automated repetitive workflows with Python and Node.js, saving approximately <b>15 hours per week</b> of manual effort.</li>
+                            <li>Collaborated with product, QA and support in a <b>10+ developer</b> Agile team to ship <b>20+ enhancements</b> across requirements, testing, deployment and maintenance.</li>
+                        </ul>
+                    </article>
+            </div>
+        </div>
+    </section>
+
     <!-- Skills Section -->
     <section id="skills" class="py-20">
         <div class="container mx-auto px-6">
@@ -608,61 +691,77 @@
             <div class="mb-16 reveal">
                 <h3 class="text-2xl md:text-3xl font-semibold mb-8 text-center">Technical Stack</h3>
                 <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-4 gap-4 md:gap-6">
-                    <div class="skill-card glass p-8 rounded-2xl text-center hover-lift">
+                    <div class="skill-card glass p-4 sm:p-6 md:p-8 rounded-2xl text-center hover-lift">
                         <i class="fab fa-html5 text-6xl mb-4" style="color: #E34F26;"></i>
-                        <p class="font-semibold text-xl">HTML5</p>
+                        <p class="font-semibold text-base sm:text-lg md:text-xl">HTML5</p>
                         <div class="mt-4 h-2 bg-gray-700 rounded-full overflow-hidden">
                             <div class="h-full premium-gradient" style="width: 95%;"></div>
                         </div>
                     </div>
-                    <div class="skill-card glass p-8 rounded-2xl text-center hover-lift">
+                    <div class="skill-card glass p-4 sm:p-6 md:p-8 rounded-2xl text-center hover-lift">
                         <i class="fab fa-css3-alt text-6xl mb-4" style="color: #1572B6;"></i>
-                        <p class="font-semibold text-xl">CSS3</p>
+                        <p class="font-semibold text-base sm:text-lg md:text-xl">CSS3</p>
                         <div class="mt-4 h-2 bg-gray-700 rounded-full overflow-hidden">
                             <div class="h-full premium-gradient" style="width: 90%;"></div>
                         </div>
                     </div>
-                    <div class="skill-card glass p-8 rounded-2xl text-center hover-lift">
+                    <div class="skill-card glass p-4 sm:p-6 md:p-8 rounded-2xl text-center hover-lift">
                         <i class="fab fa-js text-6xl mb-4" style="color: #F7DF1E;"></i>
-                        <p class="font-semibold text-xl">JavaScript</p>
+                        <p class="font-semibold text-base sm:text-lg md:text-xl">JavaScript</p>
                         <div class="mt-4 h-2 bg-gray-700 rounded-full overflow-hidden">
                             <div class="h-full premium-gradient" style="width: 92%;"></div>
                         </div>
                     </div>
-                    <div class="skill-card glass p-8 rounded-2xl text-center hover-lift">
+                    <div class="skill-card glass p-4 sm:p-6 md:p-8 rounded-2xl text-center hover-lift">
                         <i class="fab fa-angular text-6xl mb-4" style="color: #DD0031;"></i>
-                        <p class="font-semibold text-xl">Angular</p>
+                        <p class="font-semibold text-base sm:text-lg md:text-xl">Angular</p>
                         <div class="mt-4 h-2 bg-gray-700 rounded-full overflow-hidden">
                             <div class="h-full premium-gradient" style="width: 88%;"></div>
                         </div>
                     </div>
-                    <div class="skill-card glass p-8 rounded-2xl text-center hover-lift">
+                    <div class="skill-card glass p-4 sm:p-6 md:p-8 rounded-2xl text-center hover-lift">
                         <i class="fab fa-react text-6xl mb-4" style="color: #61DAFB;"></i>
-                        <p class="font-semibold text-xl">React</p>
+                        <p class="font-semibold text-base sm:text-lg md:text-xl">React</p>
                         <div class="mt-4 h-2 bg-gray-700 rounded-full overflow-hidden">
                             <div class="h-full premium-gradient" style="width: 85%;"></div>
                         </div>
                     </div>
-                    <div class="skill-card glass p-8 rounded-2xl text-center hover-lift">
+                    <div class="skill-card glass p-4 sm:p-6 md:p-8 rounded-2xl text-center hover-lift">
                         <i class="fab fa-node text-6xl mb-4" style="color: #339933;"></i>
-                        <p class="font-semibold text-xl">Node.js</p>
+                        <p class="font-semibold text-base sm:text-lg md:text-xl">Node.js</p>
                         <div class="mt-4 h-2 bg-gray-700 rounded-full overflow-hidden">
                             <div class="h-full premium-gradient" style="width: 87%;"></div>
                         </div>
                     </div>
-                    <div class="skill-card glass p-8 rounded-2xl text-center hover-lift">
+                    <div class="skill-card glass p-4 sm:p-6 md:p-8 rounded-2xl text-center hover-lift">
                         <i class="fas fa-database text-6xl mb-4" style="color: #4479A1;"></i>
-                        <p class="font-semibold text-xl">MySQL</p>
+                        <p class="font-semibold text-base sm:text-lg md:text-xl">MySQL</p>
                         <div class="mt-4 h-2 bg-gray-700 rounded-full overflow-hidden">
                             <div class="h-full premium-gradient" style="width: 83%;"></div>
                         </div>
                     </div>
-                    <div class="skill-card glass p-8 rounded-2xl text-center hover-lift">
+                    <div class="skill-card glass p-4 sm:p-6 md:p-8 rounded-2xl text-center hover-lift">
                         <i class="fab fa-python text-6xl mb-4" style="color: #3776AB;"></i>
-                        <p class="font-semibold text-xl">Python</p>
+                        <p class="font-semibold text-base sm:text-lg md:text-xl">Python</p>
                         <div class="mt-4 h-2 bg-gray-700 rounded-full overflow-hidden">
                             <div class="h-full premium-gradient" style="width: 80%;"></div>
                         </div>
+                    </div>
+                    <div class="skill-card glass p-4 sm:p-6 md:p-8 rounded-2xl text-center hover-lift">
+                        <i class="fas fa-code text-5xl mb-4 gradient-text" aria-hidden="true"></i>
+                        <p class="font-semibold text-base sm:text-lg">TypeScript</p>
+                    </div>
+                    <div class="skill-card glass p-4 sm:p-6 md:p-8 rounded-2xl text-center hover-lift">
+                        <i class="fas fa-layer-group text-5xl mb-4 gradient-text" aria-hidden="true"></i>
+                        <p class="font-semibold text-base sm:text-lg">Next.js</p>
+                    </div>
+                    <div class="skill-card glass p-4 sm:p-6 md:p-8 rounded-2xl text-center hover-lift">
+                        <i class="fas fa-bolt text-5xl mb-4 gradient-text" aria-hidden="true"></i>
+                        <p class="font-semibold text-base sm:text-lg">FastAPI</p>
+                    </div>
+                    <div class="skill-card glass p-4 sm:p-6 md:p-8 rounded-2xl text-center hover-lift">
+                        <i class="fas fa-database text-5xl mb-4 gradient-text" aria-hidden="true"></i>
+                        <p class="font-semibold text-base sm:text-lg">PostgreSQL</p>
                     </div>
                 </div>
             </div>
@@ -670,38 +769,93 @@
             <div class="reveal">
                 <h3 class="text-2xl md:text-3xl font-semibold mb-8 text-center">AI & Modern Tools</h3>
                 <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-4 gap-4 md:gap-6">
-                    <div class="skill-card glass p-8 rounded-2xl text-center hover-lift">
-                        <i class="fas fa-robot text-6xl mb-4 gradient-text"></i>
-                        <p class="font-semibold text-xl">Replit</p>
+                    <div class="skill-card glass p-4 sm:p-6 md:p-8 rounded-2xl text-center hover-lift">
+                        <i class="fas fa-mouse-pointer text-5xl mb-4 gradient-text" aria-hidden="true"></i>
+                        <p class="font-semibold text-base sm:text-lg">Cursor</p>
                     </div>
-                    <div class="skill-card glass p-8 rounded-2xl text-center hover-lift">
-                        <i class="fas fa-bolt text-6xl mb-4 gradient-text"></i>
-                        <p class="font-semibold text-xl">Bolt.new</p>
+                    <div class="skill-card glass p-4 sm:p-6 md:p-8 rounded-2xl text-center hover-lift">
+                        <i class="fas fa-rocket text-5xl mb-4 gradient-text" aria-hidden="true"></i>
+                        <p class="font-semibold text-base sm:text-lg">Antigravity</p>
                     </div>
-                    <div class="skill-card glass p-8 rounded-2xl text-center hover-lift">
-                        <i class="fas fa-cube text-6xl mb-4 gradient-text"></i>
-                        <p class="font-semibold text-xl">V0.dev</p>
+                    <div class="skill-card glass p-4 sm:p-6 md:p-8 rounded-2xl text-center hover-lift">
+                        <i class="fas fa-code text-5xl mb-4 gradient-text" aria-hidden="true"></i>
+                        <p class="font-semibold text-base sm:text-lg">Codex</p>
                     </div>
-                    <div class="skill-card glass p-8 rounded-2xl text-center hover-lift">
+                    <div class="skill-card glass p-4 sm:p-6 md:p-8 rounded-2xl text-center hover-lift">
+                        <i class="fas fa-terminal text-5xl mb-4 gradient-text" aria-hidden="true"></i>
+                        <p class="font-semibold text-base sm:text-lg">Claude Code</p>
+                    </div>
+                    <div class="skill-card glass p-4 sm:p-6 md:p-8 rounded-2xl text-center hover-lift">
                         <i class="fas fa-brain text-6xl mb-4 gradient-text"></i>
-                        <p class="font-semibold text-xl">LLMs</p>
+                        <p class="font-semibold text-base sm:text-lg md:text-xl">LLMs</p>
                     </div>
-                    <div class="skill-card glass p-8 rounded-2xl text-center hover-lift">
+                    <div class="skill-card glass p-4 sm:p-6 md:p-8 rounded-2xl text-center hover-lift">
                         <i class="fas fa-link text-6xl mb-4 gradient-text"></i>
-                        <p class="font-semibold text-xl">Langchain</p>
+                        <p class="font-semibold text-base sm:text-lg md:text-xl">LangChain</p>
                     </div>
-                    <div class="skill-card glass p-8 rounded-2xl text-center hover-lift">
+                    <div class="skill-card glass p-4 sm:p-6 md:p-8 rounded-2xl text-center hover-lift">
                         <i class="fas fa-project-diagram text-6xl mb-4 gradient-text"></i>
-                        <p class="font-semibold text-xl">Langflow</p>
+                        <p class="font-semibold text-base sm:text-lg md:text-xl">Langflow</p>
                     </div>
-                    <div class="skill-card glass p-8 rounded-2xl text-center hover-lift">
+                    <div class="skill-card glass p-4 sm:p-6 md:p-8 rounded-2xl text-center hover-lift">
                         <i class="fas fa-magic text-6xl mb-4 gradient-text"></i>
-                        <p class="font-semibold text-xl">Gen AI</p>
+                        <p class="font-semibold text-base sm:text-lg md:text-xl">Gen AI</p>
                     </div>
-                    <div class="skill-card glass p-8 rounded-2xl text-center hover-lift">
+                    <div class="skill-card glass p-4 sm:p-6 md:p-8 rounded-2xl text-center hover-lift">
                         <i class="fas fa-sitemap text-6xl mb-4 gradient-text"></i>
-                        <p class="font-semibold text-xl">RAG</p>
+                        <p class="font-semibold text-base sm:text-lg md:text-xl">RAG</p>
                     </div>
+                    <div class="skill-card glass p-4 sm:p-6 md:p-8 rounded-2xl text-center hover-lift">
+                        <i class="fas fa-diagram-project text-5xl mb-4 gradient-text" aria-hidden="true"></i>
+                        <p class="font-semibold text-base sm:text-lg">LangGraph</p>
+                    </div>
+                    <div class="skill-card glass p-4 sm:p-6 md:p-8 rounded-2xl text-center hover-lift">
+                        <i class="fas fa-cloud text-5xl mb-4 gradient-text" aria-hidden="true"></i>
+                        <p class="font-semibold text-base sm:text-lg">Azure OpenAI</p>
+                    </div>
+                    <div class="skill-card glass p-4 sm:p-6 md:p-8 rounded-2xl text-center hover-lift">
+                        <i class="fas fa-chart-line text-5xl mb-4 gradient-text" aria-hidden="true"></i>
+                        <p class="font-semibold text-base sm:text-lg">Langfuse</p>
+                    </div>
+                    <div class="skill-card glass p-4 sm:p-6 md:p-8 rounded-2xl text-center hover-lift">
+                        <i class="fas fa-brain text-5xl mb-4 gradient-text" aria-hidden="true"></i>
+                        <p class="font-semibold text-base sm:text-lg">Hugging Face</p>
+                    </div>
+                    <div class="skill-card glass p-4 sm:p-6 md:p-8 rounded-2xl text-center hover-lift">
+                        <i class="fas fa-robot text-6xl mb-4 gradient-text"></i>
+                        <p class="font-semibold text-base sm:text-lg md:text-xl">Replit</p>
+                    </div>
+                    <div class="skill-card glass p-4 sm:p-6 md:p-8 rounded-2xl text-center hover-lift">
+                        <i class="fas fa-cube text-6xl mb-4 gradient-text"></i>
+                        <p class="font-semibold text-base sm:text-lg md:text-xl">V0.dev</p>
+                    </div>
+                    <div class="skill-card glass p-4 sm:p-6 md:p-8 rounded-2xl text-center hover-lift">
+                        <i class="fas fa-bolt text-6xl mb-4 gradient-text"></i>
+                        <p class="font-semibold text-base sm:text-lg md:text-xl">Bolt.new</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="glass rounded-2xl p-6 md:p-8 mt-10 reveal">
+                <h3 class="text-xl font-semibold mb-5">Backend, Data &amp; Production Delivery</h3>
+                <div class="flex flex-wrap gap-2">
+                    <span class="tech-badge">REST APIs</span>
+                    <span class="tech-badge">WebSockets</span>
+                    <span class="tech-badge">JWT &amp; RBAC</span>
+                    <span class="tech-badge">MongoDB</span>
+                    <span class="tech-badge">SQLite</span>
+                    <span class="tech-badge">ChromaDB</span>
+                    <span class="tech-badge">SQLAlchemy</span>
+                    <span class="tech-badge">Docker</span>
+                    <span class="tech-badge">Kubernetes</span>
+                    <span class="tech-badge">Argo CD</span>
+                    <span class="tech-badge">CI/CD</span>
+                    <span class="tech-badge">Git &amp; GitHub</span>
+                    <span class="tech-badge">Locust</span>
+                    <span class="tech-badge">pytest</span>
+                    <span class="tech-badge">Playwright</span>
+                    <span class="tech-badge">Vercel</span>
+                    <span class="tech-badge">Render</span>
                 </div>
             </div>
         </div>
@@ -711,69 +865,143 @@
     <section id="projects" class="py-20">
         <div class="container mx-auto px-6">
             <h2 class="text-4xl md:text-5xl font-bold text-center mb-16 reveal">
-                Masterpiece <span class="gradient-text">Portfolio</span>
+                Featured <span class="gradient-text">Projects</span>
             </h2>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8 mb-16">
-                <!-- Completed Projects Header -->
-                <div class="lg:col-span-2 reveal">
+                <!-- Products and Applications Header -->
+                <div class="md:col-span-2 reveal">
                     <h3 class="text-3xl font-bold mb-8 flex items-center gap-4">
                         <span class="w-8 h-1 premium-gradient rounded-full"></span>
-                        Completed Projects
+                        Products &amp; Applications
                     </h3>
                 </div>
 
-                <!-- Project 1: RedSorm -->
-                <div class="project-card glass rounded-2xl overflow-hidden hover-lift reveal group">
+                <!-- Project: RedSorm -->
+                <article class="project-card glass rounded-2xl overflow-hidden hover-lift reveal group flex flex-col">
                     <div class="relative h-64 overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&h=600&fit=crop"
-                            alt="RedSorm" class="project-image w-full h-full object-cover">
+                        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&amp;h=600&amp;fit=crop"
+                            alt="RedSorm hospitality platform" class="project-image w-full h-full object-cover">
                         <div class="project-overlay">
-                            <i class="fas fa-qrcode text-6xl mb-4"></i>
-                            <p class="text-xl font-semibold">QR Restaurant System</p>
+                            <i class="fas fa-qrcode text-6xl mb-4" aria-hidden="true"></i>
+                            <p class="text-xl font-semibold">Hospitality Management Platform</p>
                         </div>
                     </div>
-                    <div class="p-6">
-                        <h3 class="text-2xl font-bold mb-3 gradient-text">RedSorm</h3>
-                        <p class="text-gray-400 mb-4 text-sm leading-relaxed">
-                            QR code based restaurant management system. **Launching for market release in 1 month.**
-                            Allows customers to scan, order, and pay directly.
-                        </p>
-                        <div class="mb-4">
-                            <h4 class="font-semibold mb-2 text-sm">Key Features:</h4>
-                            <ul class="space-y-1 text-gray-400 text-sm">
-                                <li class="flex items-start"><i
-                                        class="fas fa-check text-green-400 mr-2 mt-1 text-xs"></i><span>QR code scanning
-                                        for menu access</span></li>
-                                <li class="flex items-start"><i
-                                        class="fas fa-check text-green-400 mr-2 mt-1 text-xs"></i><span>Real-time order
-                                        management</span></li>
-                                <li class="flex items-start"><i
-                                        class="fas fa-check text-green-400 mr-2 mt-1 text-xs"></i><span>Multiple payment
-                                        options</span></li>
-                                <li class="flex items-start"><i
-                                        class="fas fa-check text-green-400 mr-2 mt-1 text-xs"></i><span>Revenue
-                                        analytics dashboard</span></li>
-                            </ul>
+                    <div class="p-6 flex flex-col flex-1">
+                        <div class="flex flex-wrap justify-between items-start gap-3 mb-4">
+                            <h3 class="text-2xl font-bold gradient-text">RedSorm</h3>
+                            <span class="px-3 py-1 text-sm rounded-full border text-green-300 bg-green-900/40 border-green-500/30">LIVE SAAS</span>
                         </div>
-                        <div class="mb-4 flex flex-wrap gap-2">
-                            <span class="tech-badge text-xs">React</span>
-                            <span class="tech-badge text-xs">Node.js</span>
-                            <span class="tech-badge text-xs">Express.js</span>
-                            <span class="tech-badge text-xs">MySQL</span>
+                        <p class="text-gray-400 mb-4 leading-relaxed">A live hospitality SaaS platform serving restaurants, hotels, and cafés with connected guest ordering, kitchen, billing, inventory, and multi-branch operations.</p>
+                        <ul class="space-y-3 text-gray-400 leading-relaxed list-disc pl-5 mb-5">
+                            <li>QR menus and self-service table ordering connected to real-time kitchen workflows.</li>
+                            <li>Barcode-enabled billing and inventory with multi-branch administration.</li>
+                            <li>Branch-level order, revenue, expense, and profit-and-loss analytics with custom date ranges and PDF/Excel exports.</li>
+                        </ul>
+                        <div class="mb-5 flex flex-wrap gap-1">
+                            <span class="tech-badge">React</span>
+                            <span class="tech-badge">Node.js</span>
+                            <span class="tech-badge">Express.js</span>
+                            <span class="tech-badge">MySQL</span>
                         </div>
-                        <div class="flex gap-3">
-                            <a href="#"
-                                class="btn-premium flex-1 px-4 py-2 premium-gradient text-white rounded-full font-semibold text-sm hover-glow text-center">
-                                <span><i class="fas fa-external-link-alt mr-1"></i>Live Demo</span>
-                            </a>
-                            <a href="#"
-                                class="flex-1 px-4 py-2 glass text-white rounded-full font-semibold text-sm hover-lift border border-purple-500 text-center">
-                                <i class="fab fa-github mr-1"></i>Code
-                            </a>
+                        <div class="mt-auto flex flex-col"><a href="https://redsorm.in" target="_blank" rel="noopener noreferrer" class="btn-premium px-5 py-3 premium-gradient text-white rounded-full font-semibold text-center hover-glow"><span><i class="fas fa-external-link-alt mr-2" aria-hidden="true"></i>Visit RedSorm</span></a></div>
+                    </div>
+                </article>
+
+                <!-- Project: VeloLeads -->
+                <article class="project-card glass rounded-2xl overflow-hidden hover-lift reveal group flex flex-col">
+                    <div class="relative h-64 overflow-hidden premium-gradient">
+                        <div class="project-image h-full flex flex-col items-center justify-center gap-5 px-6 text-center">
+                            <i class="fas fa-magnifying-glass-chart text-6xl" aria-hidden="true"></i>
+                            <p class="text-xl font-semibold">Lead Discovery &amp; Outreach Automation</p>
+                            <div class="flex flex-wrap justify-center gap-2"><span class="glass rounded-full px-3 py-1 text-sm">Discover</span><span class="glass rounded-full px-3 py-1 text-sm">Qualify</span><span class="glass rounded-full px-3 py-1 text-sm">Deliver</span></div>
                         </div>
                     </div>
-                </div>
+                    <div class="p-6 flex flex-col flex-1">
+                        <div class="flex flex-wrap justify-between items-start gap-3 mb-4">
+                            <h3 class="text-2xl font-bold gradient-text">VeloLeads</h3>
+                            <span class="px-3 py-1 text-sm rounded-full border text-green-300 bg-green-900/40 border-green-500/30">COMPLETED · LIVE</span>
+                        </div>
+                        <p class="text-gray-400 mb-4 leading-relaxed">A desktop prospecting product that turns location and industry searches into organized leads and scheduled email reports.</p>
+                        <ul class="space-y-3 text-gray-400 leading-relaxed list-disc pl-5 mb-5">
+                            <li>Built a desktop application for location- and industry-based prospecting, with contact enrichment, phone validation, deduplication, campaign history and Excel/email reports.</li>
+                            <li>Integrated payment verification, subscription licensing and device activation; packaged the application for Windows and macOS with guided installation.</li>
+                        </ul>
+                        <div class="mb-5 flex flex-wrap gap-1">
+                            <span class="tech-badge">Python</span>
+                            <span class="tech-badge">Playwright</span>
+                            <span class="tech-badge">BeautifulSoup</span>
+                            <span class="tech-badge">SQLite</span>
+                            <span class="tech-badge">Node.js</span>
+                            <span class="tech-badge">Express.js</span>
+                            <span class="tech-badge">Razorpay</span>
+                        </div>
+                        <div class="mt-auto flex flex-col"><a href="https://veloleads.redsorm.in/" target="_blank" rel="noopener noreferrer" class="btn-premium px-5 py-3 premium-gradient text-white rounded-full font-semibold text-center hover-glow"><span><i class="fas fa-external-link-alt mr-2" aria-hidden="true"></i>Visit VeloLeads</span></a></div>
+                    </div>
+                </article>
+
+                <!-- Project: Kisan Saathi -->
+                <article class="project-card glass rounded-2xl overflow-hidden hover-lift reveal group flex flex-col">
+                    <div class="relative h-64 overflow-hidden premium-gradient-3">
+                        <div class="project-image h-full flex flex-col items-center justify-center gap-5 px-6 text-center">
+                            <i class="fas fa-seedling text-6xl" aria-hidden="true"></i>
+                            <p class="text-xl font-semibold">Multilingual AI Agriculture Assistant</p>
+                            <div class="flex flex-wrap justify-center gap-2"><span class="glass rounded-full px-3 py-1 text-sm">6 AI agents</span><span class="glass rounded-full px-3 py-1 text-sm">3 languages</span><span class="glass rounded-full px-3 py-1 text-sm">Voice + RAG</span></div>
+                        </div>
+                    </div>
+                    <div class="p-6 flex flex-col flex-1">
+                        <div class="flex flex-wrap justify-between items-start gap-3 mb-4">
+                            <h3 class="text-2xl font-bold gradient-text">Kisan Saathi</h3>
+                            <span class="px-3 py-1 text-sm rounded-full border text-purple-300 bg-purple-900/40 border-purple-500/30">AI APPLICATION</span>
+                        </div>
+                        <p class="text-gray-400 mb-4 leading-relaxed">A conversational agriculture assistant connecting farmers with guidance, services, and bookings in their own language.</p>
+                        <ul class="space-y-3 text-gray-400 leading-relaxed list-disc pl-5 mb-5">
+                            <li>Built a supervisor workflow routing requests across <b>six AI agents</b> for labor, equipment, crop guidance, markets, schemes and general assistance, with conversational state and tool use.</li>
+                            <li>Implemented RAG with Hugging Face embeddings, database-backed booking and service publishing, and <b>Telugu, Hindi and English</b> voice interactions with confirmation for publishing.</li>
+                        </ul>
+                        <div class="mb-5 flex flex-wrap gap-1">
+                            <span class="tech-badge">Python</span>
+                            <span class="tech-badge">FastAPI</span>
+                            <span class="tech-badge">React</span>
+                            <span class="tech-badge">LangGraph</span>
+                            <span class="tech-badge">LangChain</span>
+                            <span class="tech-badge">ChromaDB</span>
+                            <span class="tech-badge">SQLModel</span>
+                        </div>
+                        <div class="mt-auto flex flex-col"><a href="#contact" class="px-5 py-3 glass text-white rounded-full font-semibold text-center hover-lift border border-purple-500">Discuss This Project</a></div>
+                    </div>
+                </article>
+
+                <!-- Project: Samiksha Setu -->
+                <article class="project-card glass rounded-2xl overflow-hidden hover-lift reveal group flex flex-col">
+                    <div class="relative h-64 overflow-hidden premium-gradient-2">
+                        <div class="project-image h-full flex flex-col items-center justify-center gap-5 px-6 text-center">
+                            <i class="fas fa-scale-balanced text-6xl" aria-hidden="true"></i>
+                            <p class="text-xl font-semibold">KSLSA Case Management</p>
+                            <div class="flex flex-wrap justify-center gap-2"><span class="glass rounded-full px-3 py-1 text-sm">Screening</span><span class="glass rounded-full px-3 py-1 text-sm">Review</span><span class="glass rounded-full px-3 py-1 text-sm">Tracking</span></div>
+                        </div>
+                    </div>
+                    <div class="p-6 flex flex-col flex-1">
+                        <div class="flex flex-wrap justify-between items-start gap-3 mb-4">
+                            <h3 class="text-2xl font-bold gradient-text">Samiksha Setu</h3>
+                            <span class="px-3 py-1 text-sm rounded-full border text-blue-300 bg-blue-900/40 border-blue-500/30">PILOT STAGE</span>
+                        </div>
+                        <p class="text-gray-400 mb-4 leading-relaxed">A case management platform in pilot stage, bringing legal review and financial assistance into a shared, auditable workflow. Discussions with the state government for a contract are in progress.</p>
+                        <ul class="space-y-3 text-gray-400 leading-relaxed list-disc pl-5 mb-5">
+                            <li>Translated pilot requirements into a shared case workflow for legal review and financial assistance, covering screening, committee decisions, deadlines and release tracking.</li>
+                            <li>Built role- and district-scoped access, audited handoffs, Excel intake validation, duplicate review, meeting packs and PDF/CSV reporting; configured persistence on Neon PostgreSQL.</li>
+                        </ul>
+                        <div class="mb-5 flex flex-wrap gap-1">
+                            <span class="tech-badge">Python</span>
+                            <span class="tech-badge">FastAPI</span>
+                            <span class="tech-badge">Next.js</span>
+                            <span class="tech-badge">TypeScript</span>
+                            <span class="tech-badge">PostgreSQL</span>
+                            <span class="tech-badge">SQLAlchemy</span>
+                        </div>
+                        <div class="mt-auto flex flex-col"><a href="#contact" class="px-5 py-3 glass text-white rounded-full font-semibold text-center hover-lift border border-purple-500">Discuss This Project</a></div>
+                    </div>
+                </article>
 
                 <!-- Project 2: My Personal Analytics Dashboard -->
                 <div class="project-card glass rounded-2xl overflow-hidden hover-lift reveal group">
@@ -788,8 +1016,8 @@
                     <div class="p-6">
                         <h3 class="text-2xl font-bold mb-3 gradient-text">Analytics Dashboard</h3>
                         <p class="text-gray-400 mb-4 text-sm leading-relaxed">
-                            A personal data management and reporting system **I built for my own project tracking** and
-                            comprehensive internal analytics.
+                            Interactive React dashboards for KPIs, operational metrics, and project tracking,
+                            with automated reporting to support data-driven decisions.
                         </p>
                         <div class="mb-4">
                             <h4 class="font-semibold mb-2 text-sm">Key Features:</h4>
@@ -805,13 +1033,10 @@
                         <div class="mb-4 flex flex-wrap gap-2">
                             <span class="tech-badge text-xs">HTML/CSS</span>
                             <span class="tech-badge text-xs">JS</span>
-                            <span class="tech-badge text-xs">Personal Tool</span>
+                            <span class="tech-badge text-xs">React</span>
                         </div>
                         <div class="flex gap-3">
-                            <a href="#"
-                                class="btn-premium flex-1 px-4 py-2 premium-gradient text-white rounded-full font-semibold text-sm hover-glow text-center">
-                                <span><i class="fas fa-external-link-alt mr-1"></i>Internal View</span>
-                            </a>
+                            <span class="flex-1 px-4 py-2 glass text-gray-300 rounded-full text-sm text-center">Internal View · Personal project</span>
                         </div>
                     </div>
                 </div>
@@ -827,10 +1052,10 @@
                         </div>
                     </div>
                     <div class="p-6">
-                        <h3 class="text-2xl font-bold mb-3 gradient-text">Automatic Reminder</h3>
+                        <h3 class="text-2xl font-bold mb-3 gradient-text">Automatic Reminder and Notification Tool</h3>
                         <p class="text-gray-400 mb-4 text-sm leading-relaxed">
-                            A personal desktop automation tool **I developed to manage my tasks** and schedule important
-                            project milestones.
+                            A Python desktop automation tool for scheduled task alerts, notifications,
+                            and project milestones, reducing manual monitoring and missed follow-ups.
                         </p>
                         <div class="mb-4">
                             <h4 class="font-semibold mb-2 text-sm">Key Features:</h4>
@@ -848,10 +1073,7 @@
                             <span class="tech-badge text-xs">Personal Use</span>
                         </div>
                         <div class="flex gap-3">
-                            <a href="#"
-                                class="btn-premium flex-1 px-4 py-2 premium-gradient text-white rounded-full font-semibold text-sm hover-glow text-center">
-                                <span><i class="fas fa-external-link-alt mr-1"></i>Internal Tool</span>
-                            </a>
+                            <span class="flex-1 px-4 py-2 glass text-gray-300 rounded-full text-sm text-center">Internal Tool · Personal project</span>
                         </div>
                     </div>
                 </div>
@@ -859,13 +1081,12 @@
 
             <!-- In Progress Projects -->
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8 mt-16">
-                <div class="lg:col-span-2 reveal">
+                <div class="md:col-span-2 reveal">
                     <h3 class="text-3xl font-bold mb-4 flex items-center gap-4">
                         <span class="w-8 h-1 premium-gradient-2 rounded-full"></span>
-                        Own Projects (Coming Soon)
+                        Projects in Development
                     </h3>
-                    <p class="text-gray-400 mb-8 italic">Dashboards are ready; currently refining features for market
-                        release.</p>
+                    <p class="text-gray-400 mb-8 italic">Ongoing builds and product ideas, alongside the applications showcased above.</p>
                 </div>
 
                 <!-- Project 6: ATS (Applicant Tracking System) -->
@@ -882,7 +1103,7 @@
                         <div class="flex justify-between items-start mb-3">
                             <h3 class="text-2xl font-bold gradient-text">ATS (Applicant Tracking System)</h3>
                             <span
-                                class="px-3 py-1 bg-purple-900/50 text-purple-300 text-[10px] rounded-full border border-purple-500/30">PENDING</span>
+                                class="px-3 py-1 bg-purple-900/50 text-purple-300 text-[10px] rounded-full border border-purple-500/30">IDEATING</span>
                         </div>
                         <p class="text-gray-400 mb-4 text-sm leading-relaxed">
                             A simple and best ATS tool designed for the recruitment process to make hiring easy,
@@ -915,15 +1136,17 @@
                         <div class="flex justify-between items-start mb-3">
                             <h3 class="text-2xl font-bold gradient-text">GuideAspire</h3>
                             <span
-                                class="px-3 py-1 bg-blue-900/50 text-blue-300 text-[10px] rounded-full border border-blue-500/30">NEW</span>
+                                class="px-3 py-1 bg-blue-900/50 text-blue-300 text-[10px] rounded-full border border-blue-500/30">IN DEVELOPMENT</span>
                         </div>
                         <p class="text-gray-400 mb-4 text-sm leading-relaxed">
-                            Next-gen platform focused on career development, teaching job skills and financial literacy.
+                            A learning platform in development for job-ready skills, analytical thinking, practical problem-solving, and financial literacy, with Node.js and MySQL services for structured learning workflows.
                         </p>
                         <div class="mb-4 flex flex-wrap gap-2">
                             <span class="tech-badge text-xs">Angular</span>
                             <span class="tech-badge text-xs">Node.js</span>
                             <span class="tech-badge text-xs">MySQL</span>
+                            <span class="tech-badge text-xs">Express</span>
+
                         </div>
                         <div class="flex gap-3">
                             <div class="flex-1 py-2 text-gray-500 text-sm italic font-medium">🚀 Coming Soon...</div>
@@ -954,6 +1177,8 @@
                             <span class="tech-badge text-xs">React</span>
                             <span class="tech-badge text-xs">Express</span>
                             <span class="tech-badge text-xs">MySQL</span>
+                            <span class="tech-badge text-xs">Node.js</span>
+
                         </div>
                         <div class="flex gap-3">
                             <div class="flex-1 py-2 text-gray-500 text-sm italic font-medium">🛠️ Building...</div>
@@ -979,15 +1204,15 @@
                         class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6 border-b border-white/10 pb-8">
                         <div>
                             <h3 class="text-3xl font-bold mb-2">Sura Rajeswara Reddy</h3>
-                            <p class="text-purple-400 font-semibold mb-4">AI Tools Expert & Vibe Coder</p>
+                            <p class="text-purple-400 font-semibold mb-4">AI Engineer</p>
                             <div class="flex flex-wrap gap-4 text-sm text-gray-400">
                                 <span class="flex items-center gap-2"><i class="fas fa-phone"></i> +91 9603035831</span>
                                 <span class="flex items-center gap-2"><i class="fas fa-envelope"></i>
                                     rajeshreddysura75713@gmail.com</span>
                             </div>
                         </div>
-                        <a href="Rajesh.pdf" download="Rajesh_Resume.pdf"
-                            class="btn-premium px-6 py-3 premium-gradient-2 text-white rounded-full font-semibold hover-glow flex items-center gap-2">
+                        <a href="Rajesh.pdf" download="Rajesh_AI_Engineer_Resume.pdf"
+                            class="btn-premium shrink-0 px-6 py-3 premium-gradient-2 text-white rounded-full font-semibold hover-glow flex items-center gap-2">
                             <i class="fas fa-file-pdf"></i>
                             <span>Download Resume</span>
                         </a>
@@ -1000,64 +1225,73 @@
                             Professional Summary
                         </h4>
                         <p class="text-gray-400 leading-relaxed">
-                            AI tools expert and vibe coder with 2.5+ years of professional experience in building
-                            full-stack applications, automation tools, and productivity systems. Skilled in React,
-                            Node.js, Python, MySQL, and AI-assisted development workflows. Recognized as Excellent
-                            Performer of the Year (2025) and Quarterly Performer Award winner at Snovasys Software
-                            Solutions for ownership, execution speed, and high-impact delivery.
+                            AI Engineer and SaaS founder with <b>3.5 years of experience</b> delivering AI applications and full-stack products. Owns requirements, API integration, client onboarding, deployment and production support, with expertise in agentic AI and retrieval-augmented generation (RAG).
                         </p>
+                    </div>
+
+                    <!-- Technical Skills -->
+                    <div class="space-y-4">
+                        <h4 class="text-xl font-bold flex items-center gap-3"><span class="w-8 h-1 premium-gradient-3 rounded-full"></span>Technical Skills</h4>
+                        <div class="space-y-3 text-gray-400 leading-relaxed">
+                            <p><b>Languages:</b> Python, JavaScript (ES6+), TypeScript, SQL, HTML5, CSS3</p>
+                            <p><b>Frontend:</b> React.js, Next.js, Angular, responsive UI, REST API integration, data visualization</p>
+                            <p><b>Backend:</b> FastAPI, Node.js, Express.js, RESTful APIs, WebSockets, RBAC, JWT authentication</p>
+                            <p><b>AI &amp; ML:</b> LangGraph, LangChain, RAG, generative AI, prompt engineering, multi-agent orchestration, tool calling, OpenAI API, Azure OpenAI, Langfuse, Hugging Face embeddings</p>
+                            <p><b>Databases:</b> PostgreSQL, MySQL, MongoDB, SQLite, ChromaDB, SQLAlchemy, data modeling, query optimization</p>
+                            <p><b>DevOps &amp; Delivery:</b> Git, GitHub, Docker, Kubernetes, Argo CD, CI/CD, Vercel, Render, Locust, pytest, Playwright, system architecture, production debugging, unit testing, Agile/Scrum, SDLC</p>
+                        </div>
                     </div>
 
                     <!-- Experience -->
                     <div class="space-y-6">
-                        <h4 class="text-xl font-bold flex items-center gap-3">
-                            <span class="w-8 h-1 premium-gradient-2 rounded-full"></span>
-                            Experience
-                        </h4>
+                        <h4 class="text-xl font-bold flex items-center gap-3"><span class="w-8 h-1 premium-gradient-2 rounded-full"></span>Professional Experience</h4>
                         <div class="space-y-8">
-                            <div class="relative pl-8 border-l-2 border-purple-500/30">
-                                <div class="absolute -left-[9px] top-0 w-4 h-4 premium-gradient-2 rounded-full"></div>
-                                <div class="flex justify-between items-start mb-2">
-                                    <h5 class="text-lg font-bold">Founder and Full Stack Developer</h5>
-                                    <span class="text-xs px-3 py-1 glass rounded-full text-purple-400">2025 –
-                                        Present</span>
-                                </div>
-                                <p class="text-gray-400 font-medium mb-3 italic">Redsorm</p>
-                                <ul class="space-y-2 text-gray-400 text-sm list-disc pl-4">
-                                    <li>Designed and developed a full stack QR based restaurant management system,
-                                        including QR ordering, digital menu, billing, kitchen order management, and
-                                        admin dashboard.</li>
-                                    <li>Built complete product architecture, backend APIs, database schema, and
-                                        responsive frontend interface.</li>
-                                    <li>Deployed application to production and currently improving market oriented
-                                        features and client onboarding.</li>
-                                    <li>Implemented real time status updates, order tracking, analytics reporting, and
-                                        role based access control.</li>
-                                    <li>Responsible for product roadmap, feature prioritization, and continuous
-                                        enhancement.</li>
-                                </ul>
+                    <article class="relative pl-6 md:pl-8 border-l-2 border-purple-500/30">
+                        <div class="flex flex-col sm:flex-row sm:justify-between sm:items-start gap-3 mb-3">
+                            <div>
+                                <h5 class="text-lg md:text-xl font-bold">Founder and AI Full-Stack Developer</h5>
+                                <p class="text-purple-400 font-semibold mt-1">RedSorm</p>
                             </div>
-                            <div class="relative pl-8 border-l-2 border-purple-500/30">
-                                <div class="absolute -left-[9px] top-0 w-4 h-4 premium-gradient rounded-full"></div>
-                                <div class="flex justify-between items-start mb-2">
-                                    <h5 class="text-lg font-bold">Software Engineer</h5>
-                                    <span class="text-xs px-3 py-1 glass rounded-full text-purple-400">2023 –
-                                        Present</span>
-                                </div>
-                                <p class="text-gray-400 font-medium mb-3 italic">Snovasys Software Solutions</p>
-                                <ul class="space-y-2 text-gray-400 text-sm list-disc pl-4">
-                                    <li>Worked on Time Champ product including User Module and Office TV Module used by
-                                        enterprise clients.</li>
-                                    <li>Resolved high-priority live production issues by accessing client systems,
-                                        improving uptime and customer satisfaction.</li>
-                                    <li>Automated repetitive operational workflows to reduce support effort and response
-                                        time.</li>
-                                    <li>Collaborated with product, QA, and support teams for rapid feature delivery and
-                                        bug resolution.</li>
-                                    <li>Awards: Excellent Performer of the Year (2025), Quarterly Performer Award.</li>
-                                </ul>
-                            </div>
+                            <span class="text-sm px-3 py-1 glass rounded-full text-purple-300 whitespace-nowrap self-start">Sep 2025 – Present</span>
                         </div>
+                        <p class="text-gray-400 text-sm mb-4"><i class="fas fa-map-marker-alt mr-2" aria-hidden="true"></i>Bangalore, India</p>
+                        <ul class="space-y-3 text-gray-400 leading-relaxed list-disc pl-5">
+                            <li>Founded, built, and launched RedSorm, a live SaaS platform serving restaurants, hotels, and cafés. Led client demos and onboarding, prioritized the roadmap based on operator feedback, and cut onboarding time by <b>40%</b>.</li>
+                            <li>Built a hospitality platform connecting QR menus and self-service ordering with real-time kitchen workflows, barcode-enabled billing and inventory, and multi-branch administration.</li>
+                            <li>Designed <b>20+ REST APIs</b> and a normalized MySQL schema, reducing average query response time by <b>35%</b>; implemented role-based access for <b>5+ user roles</b> and operated the platform with <b>99%+ uptime</b>.</li>
+                            <li>Built branch-level analytics for orders, revenue, expenses, and profit and loss, with custom date ranges and PDF and Excel exports.</li>
+                        </ul>
+                    </article>
+                    <article class="relative pl-6 md:pl-8 border-l-2 border-purple-500/30">
+                        <div class="flex flex-col sm:flex-row sm:justify-between sm:items-start gap-3 mb-3">
+                            <div>
+                                <h5 class="text-lg md:text-xl font-bold">AI Engineer</h5>
+                                <p class="text-purple-400 font-semibold mt-1">PwC</p>
+                            </div>
+                            <span class="text-sm px-3 py-1 glass rounded-full text-purple-300 whitespace-nowrap self-start">Apr 2025 – Present</span>
+                        </div>
+                        <p class="text-gray-400 text-sm mb-4"><i class="fas fa-map-marker-alt mr-2" aria-hidden="true"></i>Hyderabad, India</p>
+                        <ul class="space-y-3 text-gray-400 leading-relaxed list-disc pl-5">
+                            <li>Built an enterprise AI readiness platform with <b>Python, FastAPI, Next.js, TypeScript and PostgreSQL</b>, delivering assessment workflows and client-facing features.</li>
+                            <li>Developed an agentic assistant using <b>LangGraph, Azure OpenAI and Langfuse</b>, with multi-agent routing and tool calling to answer questions on assessment results.</li>
+                        </ul>
+                    </article>
+                    <article class="relative pl-6 md:pl-8 border-l-2 border-purple-500/30">
+                        <div class="flex flex-col sm:flex-row sm:justify-between sm:items-start gap-3 mb-3">
+                            <div>
+                                <h5 class="text-lg md:text-xl font-bold">AI Engineer</h5>
+                                <p class="text-purple-400 font-semibold mt-1">Snovasys Software Solutions Pvt Ltd</p>
+                            </div>
+                            <span class="text-sm px-3 py-1 glass rounded-full text-purple-300 whitespace-nowrap self-start">Aug 2023 – Mar 2025</span>
+                        </div>
+                        <p class="text-gray-400 text-sm mb-4"><i class="fas fa-map-marker-alt mr-2" aria-hidden="true"></i>Ongole, India</p>
+                        <ul class="space-y-3 text-gray-400 leading-relaxed list-disc pl-5">
+                            <li>Delivered User Management and Office TV Dashboard modules for <b>Time Champ</b>, improving dashboard load performance by <b>30%</b>.</li>
+                            <li>Resolved <b>50+ critical production bugs</b> through live debugging and direct client-system analysis, reducing average issue resolution time by <b>25%</b>.</li>
+                        </ul>
+                    </article>
+                        </div>
+                        <a href="#experience" class="inline-block text-purple-300 hover:text-white underline underline-offset-4">Explore full experience and achievements</a>
                     </div>
 
                     <!-- Education -->
@@ -1072,40 +1306,47 @@
                                 </p>
                                 <h5 class="font-bold text-sm mb-1">B.Tech – ECE</h5>
                                 <p class="text-gray-400 text-xs mb-2">RGUKT IIIT Ongole</p>
-                                <p class="text-white text-xs font-semibold">CGPA: 9.34</p>
+                                <p class="text-white text-xs font-semibold">CGPA: 9.46/10</p>
                             </div>
                             <div class="glass p-4 rounded-xl">
                                 <p class="text-pink-400 text-xs font-bold mb-1 uppercase tracking-wider">2017 – 2019</p>
                                 <h5 class="font-bold text-sm mb-1">Pre-University Course</h5>
                                 <p class="text-gray-400 text-xs mb-2">RGUKT IIIT Ongole</p>
-                                <p class="text-white text-xs font-semibold">CGPA: 9.57</p>
+                                <p class="text-white text-xs font-semibold">CGPA: 9.57/10</p>
                             </div>
                             <div class="glass p-4 rounded-xl">
                                 <p class="text-blue-400 text-xs font-bold mb-1 uppercase tracking-wider">2017</p>
                                 <h5 class="font-bold text-sm mb-1">SSC</h5>
                                 <p class="text-gray-400 text-xs mb-2">ZPHS Akaveedu</p>
-                                <p class="text-white text-xs font-semibold">CGPA: 10.0</p>
+                                <p class="text-white text-xs font-semibold">CGPA: 10.0/10</p>
                             </div>
                         </div>
                     </div>
 
-                    <!-- Awards & Certs (Small) -->
+                    <!-- Awards and Certifications -->
                     <div class="grid md:grid-cols-2 gap-8 pt-4">
                         <div class="space-y-4">
-                            <h4 class="text-lg font-bold">Awards</h4>
+                            <h4 class="text-lg font-bold">Awards &amp; Achievements</h4>
                             <ul class="space-y-2 text-gray-400 text-sm">
                                 <li class="flex items-center gap-2"><i class="fas fa-trophy text-yellow-500"></i>
-                                    Performer of the Year 2025</li>
+                                    Excellent Performer of the Year 2025 · Snovasys</li>
                                 <li class="flex items-center gap-2"><i class="fas fa-medal text-purple-400"></i>
-                                    Quarterly Performer Award</li>
-                                <li class="flex items-center gap-2"><i class="fas fa-award text-blue-400"></i> Pratibha
-                                    Award Recipient</li>
+                                    Quarterly Performer Award · Snovasys</li>
+                                <li class="flex items-center gap-2"><i class="fas fa-award text-blue-400"></i>
+                                    <span><strong class="text-gray-200">Pratibha Award</strong> · Academic Excellence</span></li>
                                 <li class="flex items-center gap-2"><i class="fas fa-running text-green-400"></i>
-                                    District-Level Athlete</li>
+                                    District-Level Athlete (Running)</li>
+                                <li class="flex items-center gap-2"><i class="fas fa-hands-helping text-pink-400" aria-hidden="true"></i>NSS Coordinator</li>
                             </ul>
                         </div>
                         <div class="space-y-4">
                             <h4 class="text-lg font-bold">Certifications</h4>
+                            <ul class="space-y-2 text-gray-400 text-sm">
+                                <li><strong class="text-gray-200">OpenAI Technical Practitioner</strong><br>OpenAI · Oct 2026</li>
+                                <li><strong class="text-gray-200">OpenAI Foundational Knowledge</strong><br>OpenAI · Sep 2026</li>
+                                <li><strong class="text-gray-200">Claude Practitioner</strong><br>Claude</li>
+                            </ul>
+                            <h4 class="text-lg font-bold pt-3">Additional Credentials</h4>
                             <ul class="space-y-2 text-gray-400 text-sm">
                                 <li>• Python Internship – Pantech Solutions</li>
                                 <li>• BDE Internship – Teachnook</li>
@@ -1176,12 +1417,12 @@
                             <div class="mt-8">
                                 <p class="text-base text-gray-400 mb-6 font-medium">Connect with me</p>
                                 <div class="flex justify-center gap-6">
-                                    <a href="#"
+                                    <a href="https://github.com/Rajesh136254" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile"
                                         class="w-14 h-14 glass rounded-full flex items-center justify-center hover-lift hover:bg-purple-600 transition shadow-lg">
                                         <i class="fab fa-github text-2xl"></i>
                                     </a>
-                                    <a href="https://www.linkedin.com/in/sura-rajeswara-reddy-6770a523a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
-                                        target="_blank"
+                                    <a href="https://www.linkedin.com/in/sura-rajeswara-reddy-6770a523a"
+                                        target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile"
                                         class="w-14 h-14 glass rounded-full flex items-center justify-center hover-lift hover:bg-purple-600 transition shadow-lg">
                                         <i class="fab fa-linkedin text-2xl"></i>
                                     </a>
@@ -1204,6 +1445,7 @@
                 <div class="flex flex-wrap justify-center gap-4 md:gap-6 text-sm md:text-base">
                     <a href="#home" class="text-gray-400 hover:text-purple-400 transition">Home</a>
                     <a href="#about" class="text-gray-400 hover:text-purple-400 transition">About</a>
+                    <a href="#experience" class="text-gray-400 hover:text-purple-400 transition">Experience</a>
                     <a href="#skills" class="text-gray-400 hover:text-purple-400 transition">Skills</a>
                     <a href="#projects" class="text-gray-400 hover:text-purple-400 transition">Projects</a>
                     <a href="#resume" class="text-gray-400 hover:text-purple-400 transition">Resume</a>
@@ -1237,17 +1479,19 @@
         const mobileMenu = document.getElementById('mobileMenu');
 
         mobileMenuBtn.addEventListener('click', () => {
-            mobileMenu.classList.toggle('active');
+            const isOpen = mobileMenu.classList.toggle('active');
+            mobileMenuBtn.setAttribute('aria-expanded', String(isOpen));
         });
 
         document.querySelectorAll('.mobile-link').forEach(link => {
             link.addEventListener('click', () => {
                 mobileMenu.classList.remove('active');
+                mobileMenuBtn.setAttribute('aria-expanded', 'false');
             });
         });
 
         // Typing Effect
-        const typingTexts = ['Full Stack Developer', 'Problem Solver', 'Tech Enthusiast', 'AI Tools Expert'];
+        const typingTexts = ['AI Engineer', 'Forward Deployed Engineer', 'SaaS Founder', 'Full Stack Developer', 'Agentic AI Developer'];
         let textIndex = 0;
         let charIndex = 0;
         let isDeleting = false;
@@ -1284,7 +1528,9 @@
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
             anchor.addEventListener('click', function (e) {
                 e.preventDefault();
-                const target = document.querySelector(this.getAttribute('href'));
+                const targetId = this.getAttribute('href').slice(1);
+                if (!targetId) return;
+                const target = document.getElementById(targetId);
                 if (target) {
                     window.scrollTo({
                         top: target.offsetTop - 80,
@@ -1324,7 +1570,7 @@
                 }
             });
         }, {
-            threshold: 0.1,
+            threshold: 0.01,
             rootMargin: '0px 0px -50px 0px'
         });
 
